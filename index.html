@@ -50,6 +50,22 @@ footer{padding:30px 0;color:#8fa0b4;font-size:12px}.footer-row{display:flex;just
 @keyframes loader-arrive{from{opacity:0;transform:translateY(18px) scale(.96)}to{opacity:1;transform:translateY(0) scale(1)}}
 @keyframes loader-pan{from{transform:scale(1.035) translateX(-.4%)}to{transform:scale(1.11) translateX(.4%)}}
 @media(prefers-reduced-motion:reduce){.loader-art,.loader-progress{animation:none!important}}
+
+/* Consistent transport-themed line icon system */
+.icon svg,.check svg,.route-line svg,.ui-arrow,.menu svg{width:24px;height:24px;display:block;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.icon{color:#8bd8ff;background:linear-gradient(145deg,rgba(72,168,255,.18),rgba(139,216,255,.07));border:1px solid rgba(139,216,255,.12)}
+.icon svg{width:25px;height:25px}
+.check{border:1px solid rgba(93,184,255,.22)}
+.check svg{width:17px;height:17px;stroke-width:2.2}
+.route-line{display:grid;place-items:center}
+.route-line:after{content:none}
+.route-line svg{width:34px;height:34px;color:var(--gold);background:#0b1a2a;padding:5px}
+.ui-arrow{width:17px;height:17px;stroke-width:2}
+.menu svg{width:22px;height:22px}
+.flag{width:19px;height:13px;display:inline-block;vertical-align:-2px;border-radius:2px;box-shadow:0 0 0 1px #ffffff30;margin-right:6px}
+.country-flag{display:inline-flex;width:27px;height:18px;vertical-align:1px;margin-right:7px;box-shadow:0 0 0 1px #ffffff30;border-radius:2px;overflow:hidden}
+.country-flag svg{width:100%;height:100%;display:block}
+.pill{display:inline-flex;align-items:center}
 </style>
 </head>
 <body>
@@ -66,32 +82,32 @@ footer{padding:30px 0;color:#8fa0b4;font-size:12px}.footer-row{display:flex;just
 <header><div class="wrap nav">
 <a class="brand" href="#top" aria-label="IVAN POMAZANSKIY"><img class="brand-mark" src="logo-wordmark.png" alt="IVAN POMAZANSKIY — пасажирські перевезення"></a>
 <nav class="navlinks" id="navlinks"><a href="#services">Послуги</a><a href="#about">Про перевезення</a><a href="#route">Маршрут</a><a href="#contacts">Контакти</a></nav>
-<a class="nav-cta" href="#booking">Залишити заявку ↗</a><button class="menu" id="menu" aria-label="Відкрити меню">☰</button>
+<a class="nav-cta" href="#booking">Залишити заявку <svg class="ui-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M8 5h11v11"/></svg></a><button class="menu" id="menu" aria-label="Відкрити меню"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
 </div></header>
 <main id="top">
 <section class="hero"><div class="wrap"><div class="hero-content reveal">
 <div class="eyebrow">Міжнародні перевезення</div>
 <h1>Від дверей<br>до <span>дверей.</span></h1>
 <p class="lead">Пасажирські та вантажні перевезення між Україною та Англією. Посилки, особисті речі й документи — в одному напрямку з вами.</p>
-<div class="hero-actions"><a class="btn" href="#booking">Замовити перевезення <span>↗</span></a><a class="btn secondary" href="#services">Переглянути послуги</a></div>
-<div class="route-pills"><span class="pill">🇺🇦 Україна</span><span class="pill">🇬🇧 Англія</span><span class="pill">Пасажири · Посилки · Вантажі</span></div>
+<div class="hero-actions"><a class="btn" href="#booking">Замовити перевезення <svg class="ui-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M8 5h11v11"/></svg></a><a class="btn secondary" href="#services">Переглянути послуги</a></div>
+<div class="route-pills"><span class="pill"><svg class="flag" viewBox="0 0 24 16" aria-hidden="true"><path fill="#2878d0" d="M0 0h24v8H0z"/><path fill="#f4d34e" d="M0 8h24v8H0z"/></svg> Україна</span><span class="pill"><svg class="flag" viewBox="0 0 24 16" aria-hidden="true"><path fill="#012169" d="M0 0h24v16H0z"/><path stroke="#fff" stroke-width="4" d="m0 0 24 16M24 0 0 16"/><path stroke="#c8102e" stroke-width="1.5" d="m0 0 24 16M24 0 0 16"/><path stroke="#fff" stroke-width="5" d="M12 0v16M0 8h24"/><path stroke="#c8102e" stroke-width="2.5" d="M12 0v16M0 8h24"/></svg> Англія</span><span class="pill">Пасажири · Посилки · Вантажі</span></div>
 </div></div></section>
 <section id="services"><div class="wrap"><div class="section-head reveal"><div class="kicker">Наші послуги</div><h2>Усе необхідне<br>для вашої дороги</h2><p>Обирайте потрібну послугу та залишайте заявку — деталі поїздки узгодимо особисто.</p></div>
 <div class="services">
-<article class="service reveal"><div class="icon">♙</div><h3>Пасажирські перевезення</h3><p>Поїздки між Україною та Англією з попереднім узгодженням деталей.</p></article>
-<article class="service reveal"><div class="icon">▣</div><h3>Посилки</h3><p>Передача особистих речей та посилок вашим близьким.</p></article>
-<article class="service reveal"><div class="icon">▰</div><h3>Вантажі</h3><p>Перевезення речей та вантажів за попередньою домовленістю.</p></article>
-<article class="service reveal"><div class="icon">▤</div><h3>Документи</h3><p>Передача документів між країнами — уточнюйте умови телефоном.</p></article>
+<article class="service reveal"><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="5" r="2.2"/><path d="M8 21h8M9 18h6l-1-5h-4l-1 5ZM8 10l4-2 4 2M7 13h10"/></svg></div><h3>Пасажирські перевезення</h3><p>Поїздки між Україною та Англією з попереднім узгодженням деталей.</p></article>
+<article class="service reveal"><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 7.5 12 4l8 3.5v9L12 20l-8-3.5z"/><path d="M4 7.5 12 11l8-3.5M12 11v9"/></svg></div><h3>Посилки</h3><p>Передача особистих речей та посилок вашим близьким.</p></article>
+<article class="service reveal"><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 8h18l-2 10H5L3 8Z"/><path d="M7 8V5h10v3M8 12h8"/></svg></div><h3>Вантажі</h3><p>Перевезення речей та вантажів за попередньою домовленістю.</p></article>
+<article class="service reveal"><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 3.5h9l3 3V21H6z"/><path d="M14.5 3.5V7H18M9 11h6M9 14.5h6M9 18h4"/></svg></div><h3>Документи</h3><p>Передача документів між країнами — уточнюйте умови телефоном.</p></article>
 </div></div></section>
 <section id="about"><div class="wrap split"><div class="photo reveal"><img src="transport-details.png" alt="Комфортний мікроавтобус та підготовлені до перевезення речі"><div class="photo-tag">Україна ↔ Англія · Від дверей до дверей</div></div>
 <div class="reveal"><div class="kicker">Просто та зручно</div><div class="section-head"><h2>Дорога, у якій важлива кожна деталь</h2><p>Мета — зробити міжнародне перевезення зрозумілим і зручним: ви повідомляєте, що потрібно перевезти або куди плануєте їхати, а ми узгоджуємо деталі напряму.</p></div>
 <div class="feature-list">
-<div class="feature"><div class="check">✓</div><div><b>Особисте узгодження</b><span>Уточнюємо маршрут, дату, формат і вартість до підтвердження замовлення.</span></div></div>
+<div class="feature"><div class="check" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m5 12 4.5 4.5L19 7"/></svg></div><div><b>Особисте узгодження</b><span>Уточнюємо маршрут, дату, формат і вартість до підтвердження замовлення.</span></div></div>
 <div class="feature"><div class="check">✓</div><div><b>Кілька видів перевезень</b><span>Пасажири, посилки, вантажі та передача документів.</span></div></div>
 <div class="feature"><div class="check">✓</div><div><b>Зручний зв'язок</b><span>Можна звернутися телефоном або залишити заявку онлайн.</span></div></div>
 </div></div></div></section>
 <section class="route" id="route"><div class="wrap"><div class="section-head reveal" style="text-align:center;margin-inline:auto"><div class="kicker">Міжнародний напрямок</div><h2>Україна — Англія</h2><p>Зв'яжіться з нами, щоб уточнити міста, доступні дати та умови поїздки.</p></div>
-<div class="route-card reveal"><div class="country">🇺🇦 Україна<small>Місце відправлення</small></div><div class="route-line"></div><div class="country">🇬🇧 Англія<small>Місце прибуття</small></div></div></div></section>
+<div class="route-card reveal"><div class="country"><span class="country-flag flag-ua" aria-hidden="true"><svg viewBox="0 0 24 16"><path fill="#2878d0" d="M0 0h24v8H0z"/><path fill="#f4d34e" d="M0 8h24v8H0z"/></svg></span> Україна<small>Місце відправлення</small></div><div class="route-line" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M5 16h21M19 8l8 8-8 8"/></svg></div><div class="country"><span class="country-flag flag-uk" aria-hidden="true"><svg viewBox="0 0 24 16"><path fill="#012169" d="M0 0h24v16H0z"/><path stroke="#fff" stroke-width="4" d="m0 0 24 16M24 0 0 16"/><path stroke="#c8102e" stroke-width="1.5" d="m0 0 24 16M24 0 0 16"/><path stroke="#fff" stroke-width="5" d="M12 0v16M0 8h24"/><path stroke="#c8102e" stroke-width="2.5" d="M12 0v16M0 8h24"/></svg></span> Англія<small>Місце прибуття</small></div></div></div></section>
 <section><div class="wrap"><div class="section-head reveal"><div class="kicker">Як замовити</div><h2>Три прості кроки</h2><p>Залиште заявку — і ми зв'яжемося з вами для уточнення деталей.</p></div>
 <div class="steps"><article class="step reveal"><div class="step-num">КРОК 01</div><h3>Оберіть послугу</h3><p>Пасажирська поїздка, посилка, вантаж або документи.</p></article><article class="step reveal"><div class="step-num">КРОК 02</div><h3>Надішліть запит</h3><p>Вкажіть контакт і коротко опишіть, що потрібно організувати.</p></article><article class="step reveal"><div class="step-num">КРОК 03</div><h3>Узгодьте деталі</h3><p>Підтвердьте маршрут, дату, умови та вартість безпосередньо з перевізником.</p></article></div></div></section>
 <section><div class="wrap"><div class="section-head reveal"><div class="kicker">Атмосфера подорожі</div><h2>Ваш шлях — наша справа</h2></div>
@@ -109,7 +125,7 @@ footer{padding:30px 0;color:#8fa0b4;font-size:12px}.footer-row{display:flex;just
 <div class="field"><label for="type">Що потрібно перевезти?</label><select id="type" name="type"><option>Пасажирське перевезення</option><option>Посилка</option><option>Вантаж</option><option>Документи</option></select></div>
 <div class="field"><label for="direction">Напрямок / міста</label><input id="direction" name="direction" placeholder="Наприклад, Україна — Англія"></div>
 <div class="field"><label for="details">Деталі запиту</label><textarea id="details" name="details" placeholder="Бажана дата, кількість пасажирів або опис вантажу..."></textarea></div>
-<button class="btn" type="submit">Надіслати заявку у WhatsApp ↗</button>
+<button class="btn" type="submit">Надіслати заявку у WhatsApp <svg class="ui-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M8 5h11v11"/></svg></button>
 <div class="hint">Відкриється WhatsApp із підготовленим повідомленням для перевізника.</div>
 </form></div></section>
 </main>
