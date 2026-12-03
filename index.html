@@ -207,6 +207,47 @@ footer{padding:30px 0;color:#8fa0b4;font-size:12px}.footer-row{display:flex;just
 @keyframes van-suspension{0%,100%{transform:translateY(0)}50%{transform:translateY(.65px)}}
 @keyframes van-beam-pulse{0%,100%{opacity:.12}50%{opacity:.28}}
 .route-map-caption{margin-top:0}
+
+/* Premium Sprinter model — metallic graphite body, detailed glass, trim and headlights */
+.route-vehicle{filter:drop-shadow(0 5px 8px rgba(0,0,0,.62))}
+.sprinter-ground-shadow{fill:rgba(0,0,0,.56);filter:blur(3px)}
+.sprinter-headlight-beam{fill:url(#route-van-beam);opacity:.2;filter:blur(1.5px);animation:sprinter-beam 1.8s ease-in-out infinite}
+.sprinter-shell{transform-box:fill-box;transform-origin:center;animation:sprinter-suspension 1.25s ease-in-out infinite}
+.sprinter-body{fill:url(#route-van-paint);stroke:#b8cbd5;stroke-opacity:.72;stroke-width:1.15;stroke-linejoin:round}
+.sprinter-roof-highlight{fill:none;stroke:#e1edf2;stroke-opacity:.72;stroke-width:.85;stroke-linecap:round}
+.sprinter-side-lower{fill:#101c26;stroke:#526b7b;stroke-width:.7;opacity:.97}
+.sprinter-sill{fill:none;stroke:#a8bac3;stroke-opacity:.7;stroke-width:.7}
+.sprinter-windscreen,.sprinter-driver-window,.sprinter-passenger-glass{fill:url(#route-van-glass);stroke:#a7c7d9;stroke-width:.85;stroke-linejoin:round}
+.sprinter-window-glint,.sprinter-glass-reflection{fill:none;stroke:#d7effb;stroke-opacity:.55;stroke-width:.8;stroke-linecap:round}
+.sprinter-door-seams{fill:none;stroke:#8da2af;stroke-opacity:.62;stroke-width:.8}
+.sprinter-door-handle{fill:none;stroke:#d6e0e5;stroke-width:1.1;stroke-linecap:round}
+.sprinter-side-crease{fill:none;stroke:#d4e0e6;stroke-opacity:.32;stroke-width:.65}
+.sprinter-protection{fill:none;stroke:#0b141c;stroke-width:2.4;stroke-linecap:round}
+.sprinter-side-indicator{fill:#f4b65d;stroke:#ffe0a2;stroke-width:.4}
+.sprinter-rear-lamp{fill:#ad4b49;stroke:#ffb49a;stroke-width:.5}
+.sprinter-front-face{fill:#172937;stroke:#a9bdc8;stroke-width:.8}
+.sprinter-grille{fill:none;stroke:url(#route-van-chrome);stroke-width:.85;stroke-linecap:round}
+.sprinter-emblem-ring{fill:#aebdc5;stroke:#eff5f8;stroke-width:.4}
+.sprinter-emblem-star{fill:none;stroke:#243b4b;stroke-width:.65;stroke-linecap:round;stroke-linejoin:round}
+.sprinter-front-bumper{fill:none;stroke:#d0dbe0;stroke-width:1.3;stroke-linecap:round}
+.sprinter-headlamp{fill:#d7e9f2;stroke:#fff4d0;stroke-width:.65}
+.sprinter-headlamp-core{fill:#fff6d8;stroke:#fff;stroke-width:.35}
+.sprinter-mirror-arm{fill:none;stroke:#263b49;stroke-width:1.2;stroke-linecap:round}
+.sprinter-mirror{fill:#182b39;stroke:#a5bac6;stroke-width:.7}
+.sprinter-antenna{fill:none;stroke:#b6c8d1;stroke-width:.7;stroke-linecap:round}
+.sprinter-tyre{fill:#050b11;stroke:#72828b;stroke-width:.75}
+.sprinter-tyre-sidewall{fill:#111d27;stroke:#374d5a;stroke-width:.45}
+.sprinter-rim{fill:url(#route-van-wheel-metal);stroke:#e2ebef;stroke-width:.55}
+.sprinter-rim-inner{fill:#1b3343;stroke:#cad7dd;stroke-width:.5}
+.sprinter-spokes{fill:none;stroke:#e8f0f3;stroke-width:.58;stroke-linecap:round}
+.sprinter-hub{fill:#b8c8d0;stroke:#f2f7f9;stroke-width:.42}
+@keyframes sprinter-suspension{0%,100%{transform:translateY(0)}50%{transform:translateY(.55px)}}
+@keyframes sprinter-beam{0%,100%{opacity:.13}50%{opacity:.34}}
+@media(prefers-reduced-motion:reduce){
+ .sprinter-shell,.sprinter-headlight-beam,.sprinter-spokes{animation:none!important}
+ .sprinter-wheel .sprinter-spokes animateTransform{display:none}
+}
+
 </style>
 </head>
 <body>
@@ -282,11 +323,29 @@ footer{padding:30px 0;color:#8fa0b4;font-size:12px}.footer-row{display:flex;just
             <pattern id="route-grid" width="44" height="44" patternUnits="userSpaceOnUse">
               <path d="M44 0H0V44" fill="none" stroke="#8ecfff" stroke-opacity=".055" stroke-width="1"/>
             </pattern>
-                      <linearGradient id="route-van-paint" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0" stop-color="#f0d9a8"/>
-              <stop offset=".48" stop-color="#d5b879"/>
-              <stop offset="1" stop-color="#917448"/>
+                      <linearGradient id="route-van-paint" x1="0" y1="0" x2=".12" y2="1">
+              <stop offset="0" stop-color="#8295a3"/>
+              <stop offset=".18" stop-color="#465b6b"/>
+              <stop offset=".53" stop-color="#263b4b"/>
+              <stop offset=".82" stop-color="#142431"/>
+              <stop offset="1" stop-color="#09141e"/>
             </linearGradient>
+            <linearGradient id="route-van-glass" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#a7d8f1" stop-opacity=".85"/>
+              <stop offset=".22" stop-color="#294e67"/>
+              <stop offset=".7" stop-color="#11283b"/>
+              <stop offset="1" stop-color="#091723"/>
+            </linearGradient>
+            <linearGradient id="route-van-chrome" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#f1f7fa"/>
+              <stop offset=".48" stop-color="#8297a5"/>
+              <stop offset="1" stop-color="#344b5a"/>
+            </linearGradient>
+            <radialGradient id="route-van-wheel-metal">
+              <stop offset="0" stop-color="#dbe5e9"/>
+              <stop offset=".55" stop-color="#8fa3ad"/>
+              <stop offset="1" stop-color="#344b59"/>
+            </radialGradient>
             <linearGradient id="route-van-beam" x1="0" y1="0" x2="1" y2="0">
               <stop offset="0" stop-color="#f9d98e" stop-opacity="0"/>
               <stop offset="1" stop-color="#f9d98e" stop-opacity=".85"/>
@@ -316,49 +375,83 @@ footer{padding:30px 0;color:#8fa0b4;font-size:12px}.footer-row{display:flex;just
           </g>
 
           <g class="route-vehicle" aria-hidden="true">
-            <!-- Detailed Sprinter-style side silhouette; front faces left toward the UK. -->
-            <ellipse class="route-van-shadow" cx="-1" cy="15" rx="43" ry="5.5"/>
-            <path class="route-van-headlight-beam" d="M-42 -2 -67 -8 -67 5 -42 4Z"/>
+            <!-- Long-wheelbase high-roof Sprinter-style passenger van, left-facing. -->
+            <ellipse class="sprinter-ground-shadow" cx="0" cy="17" rx="68" ry="5.6"/>
+            <path class="sprinter-headlight-beam" d="M-64 -7 -112 -17 -112 8 -64 2Z"/>
 
-            <g class="route-van-bodywork">
-              <path class="route-van-body" d="M-43 7V-4L-38 -10 -32 -17Q-30 -20 -25 -20H29Q37 -20 40 -13L43 -5V7Z"/>
-              <path class="route-van-lower" d="M-42 2H42V7H-42Z"/>
-              <path class="route-van-windshield" d="M-34 -15 -27 -18H-20L-13 -6H-38L-37 -10Z"/>
-              <path class="route-van-window" d="M-10 -17H1V-6H-11Z"/>
-              <path class="route-van-window" d="M4 -17H17V-6H4Z"/>
-              <path class="route-van-window" d="M20 -17H29Q33 -17 35 -12L37 -6H20Z"/>
-              <path class="route-van-window-divider" d="M2 -17V-6M18 -17V-6"/>
-              <path class="route-van-detail" d="M-12 -5V5M18 -5V5M-9 1H-5M22 1H26M-39 3H39"/>
-              <path class="route-van-handle" d="M-6 -1h5M24 -1h5"/>
-              <path class="route-van-front-grille" d="M-43 -1h3M-43 2h3"/>
-              <path class="route-van-light" d="M-43 -5 -39 -5 -38 -2 -43 -1Z"/>
-              <path class="route-van-taillight" d="M40 -10h2v7h-2Z"/>
-              <path class="route-van-bumper" d="M-43 6h7M36 6h7"/>
+            <g class="sprinter-shell">
+              <path class="sprinter-body" d="
+                M-68 8
+                L-68 1 Q-68 -4 -63 -7
+                L-57 -10 L-44 -27
+                Q-41 -32 -35 -32
+                H47 Q58 -32 63 -22
+                L69 -6 V8 H55
+                C54 -1 47 -8 39 -8
+                C30 -8 24 -1 23 8
+                H-20
+                C-21 -1 -27 -8 -35 -8
+                C-43 -8 -49 -1 -50 8 Z"/>
+              <path class="sprinter-roof-highlight" d="M-34 -31H46Q55 -31 60 -21"/>
+              <path class="sprinter-side-lower" d="M-59 2H-48Q-46 -2 -42 -4Q-38 -6 -34 -6Q-25 -6 -20 2H23Q28 -6 39 -6Q51 -6 56 2H65V7H-59Z"/>
+              <path class="sprinter-sill" d="M-19 5H22M48 5H56"/>
+
+              <path class="sprinter-windscreen" d="M-44 -26 -35 -30 -29 -29 -22 -8 -55 -8 -54 -13Z"/>
+              <path class="sprinter-driver-window" d="M-30 -28H-17Q-13 -28 -11 -24L-8 -8H-21Z"/>
+              <path class="sprinter-window-glint" d="M-41 -25 -34 -28M-27 -25 -23 -12"/>
+
+              <path class="sprinter-passenger-glass" d="M-5 -27H8V-9H-5Z"/>
+              <path class="sprinter-passenger-glass" d="M11 -27H25V-9H11Z"/>
+              <path class="sprinter-passenger-glass" d="M28 -27H43Q48 -27 51 -21L55 -9H28Z"/>
+              <path class="sprinter-glass-reflection" d="M-3 -25H5M13 -25H22M30 -25H41M32 -22H47"/>
+
+              <path class="sprinter-door-seams" d="M-7 -7V5M27 -7V5M-7 -7H27"/>
+              <path class="sprinter-door-handle" d="M-1 -4h6M34 -4h6"/>
+              <path class="sprinter-side-crease" d="M-17 -2H22M-57 -1H-49M-17 1H22"/>
+              <path class="sprinter-protection" d="M-17 3H21M44 3H52"/>
+              <path class="sprinter-side-indicator" d="M-52 -4h4l-1 2h-4Z"/>
+              <path class="sprinter-rear-lamp" d="M61 -17h3v11h-3Z"/>
+
+              <path class="sprinter-front-face" d="M-68 0 -62 -7 -58 -7 -58 5 -68 5Z"/>
+              <path class="sprinter-grille" d="M-66 -1H-61M-66 1H-61M-66 3H-61"/>
+              <circle class="sprinter-emblem-ring" cx="-62.4" cy="-2.8" r="2.1"/>
+              <path class="sprinter-emblem-star" d="M-62.4 -4.7V-2.8L-64 -1.8M-62.4 -2.8 -60.7 -1.8"/>
+              <path class="sprinter-front-bumper" d="M-68 5H-60"/>
+              <path class="sprinter-headlamp" d="M-60 -7 -55 -9 -52 -6 -56 -3 -61 -3Z"/>
+              <path class="sprinter-headlamp-core" d="M-58 -6 -55 -7 -54 -6 -57 -4Z"/>
+
+              <path class="sprinter-mirror-arm" d="M-28 -18 -34 -19 -37 -16"/>
+              <path class="sprinter-mirror" d="M-39 -18Q-39 -21 -36 -21H-32V-16H-37Q-39 -16 -39 -18Z"/>
+              <path class="sprinter-antenna" d="M40 -32 42 -37"/>
             </g>
 
-            <g class="route-wheel" transform="translate(-27 8)">
-              <circle class="route-wheel-tyre" r="6.1"/>
-              <circle class="route-wheel-rim" r="3.7"/>
-              <circle class="route-wheel-hub" r="1.35"/>
-              <g class="route-wheel-spokes">
-                <path d="M0 -3.2V3.2M-3.2 0H3.2M-2.25 -2.25 2.25 2.25M2.25 -2.25 -2.25 2.25"/>
-                <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur=".85s" repeatCount="indefinite"/>
+            <g class="sprinter-wheel" transform="translate(-35 8)">
+              <circle class="sprinter-tyre" r="8.1"/>
+              <circle class="sprinter-tyre-sidewall" r="6.1"/>
+              <circle class="sprinter-rim" r="5.1"/>
+              <circle class="sprinter-rim-inner" r="3.2"/>
+              <g class="sprinter-spokes">
+                <path d="M0 -4.4V4.4M-4.4 0H4.4M-3.1 -3.1 3.1 3.1M3.1 -3.1 -3.1 3.1"/>
+                <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur=".72s" repeatCount="indefinite"/>
               </g>
+              <circle class="sprinter-hub" r="1.25"/>
             </g>
-            <g class="route-wheel" transform="translate(25 8)">
-              <circle class="route-wheel-tyre" r="6.1"/>
-              <circle class="route-wheel-rim" r="3.7"/>
-              <circle class="route-wheel-hub" r="1.35"/>
-              <g class="route-wheel-spokes">
-                <path d="M0 -3.2V3.2M-3.2 0H3.2M-2.25 -2.25 2.25 2.25M2.25 -2.25 -2.25 2.25"/>
-                <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur=".85s" repeatCount="indefinite"/>
+            <g class="sprinter-wheel" transform="translate(39 8)">
+              <circle class="sprinter-tyre" r="8.1"/>
+              <circle class="sprinter-tyre-sidewall" r="6.1"/>
+              <circle class="sprinter-rim" r="5.1"/>
+              <circle class="sprinter-rim-inner" r="3.2"/>
+              <g class="sprinter-spokes">
+                <path d="M0 -4.4V4.4M-4.4 0H4.4M-3.1 -3.1 3.1 3.1M3.1 -3.1 -3.1 3.1"/>
+                <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur=".72s" repeatCount="indefinite"/>
               </g>
+              <circle class="sprinter-hub" r="1.25"/>
             </g>
 
             <animateMotion dur="12s" repeatCount="indefinite" rotate="0" keyPoints="0;1" keyTimes="0;1" calcMode="paced">
               <mpath href="#route-journey-path"/>
             </animateMotion>
-            <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.04;.86;.94;1" dur="12s" repeatCount="indefinite"/>
+            <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.04;.88;.95;1" dur="12s" repeatCount="indefinite"/>
           </g>
         </svg>
         <div class="route-map-caption"><span>UNITED KINGDOM · LONDON</span><span>UKRAINE · KYIV</span></div>
