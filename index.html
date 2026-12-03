@@ -31,34 +31,43 @@ footer{padding:30px 0;color:#8fa0b4;font-size:12px}.footer-row{display:flex;just
 .brand-mark{width:142px;height:46px;display:block;object-fit:contain;background:none;border-radius:0;color:transparent}
 .nav{height:82px}
 @media(max-width:560px){.brand-mark{width:122px;height:40px}}
-#route-loader{position:fixed;inset:0;z-index:1000;display:grid;place-items:center;overflow:hidden;background:#050d18;opacity:1;visibility:visible;transition:opacity .85s ease,visibility .85s ease}
+#route-loader{position:fixed;inset:0;z-index:1000;display:grid;place-items:center;overflow:hidden;background:#050b13;opacity:1;visibility:visible;transition:opacity .9s cubic-bezier(.22,.7,.2,1),visibility .9s}
 #route-loader.is-hidden{opacity:0;visibility:hidden;pointer-events:none}
-#route-loader:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(3,10,19,.9),rgba(4,13,24,.57),rgba(3,10,19,.9)),url("hero-transport.png") center 58%/cover no-repeat;transform:scale(1.035);animation:loader-pan 14s ease-in-out infinite alternate}
-#route-loader:after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 42%,transparent 0%,rgba(2,8,15,.18) 45%,rgba(2,8,15,.8) 100%)}
-.loader-content{position:relative;z-index:2;width:min(760px,88vw);display:flex;flex-direction:column;align-items:center;text-align:center;padding:30px 0}
-.loader-art{width:min(410px,72vw);max-height:240px;object-fit:contain;filter:drop-shadow(0 22px 48px rgba(0,0,0,.52));animation:loader-arrive 1.15s cubic-bezier(.2,.8,.2,1) both}
-.loader-name{margin:21px 0 0;font-weight:800;font-size:clamp(20px,3vw,30px);letter-spacing:.18em;color:#f5f7fa;text-shadow:0 3px 24px #000}
-.loader-sub{font-size:10px;letter-spacing:.34em;color:#d9c18b;margin-top:8px;text-transform:uppercase}
-.loader-route{display:flex;align-items:center;gap:15px;margin-top:35px;color:#d8e2ee;font-size:11px;letter-spacing:.18em}
-.loader-route:before,.loader-route:after{content:"";width:48px;height:1px;background:linear-gradient(90deg,transparent,#d8bb7c)}
-.loader-route:after{transform:rotate(180deg)}
-.loader-track{width:min(220px,55vw);height:2px;background:#ffffff25;margin-top:25px;overflow:hidden;border-radius:4px}
-.loader-progress{height:100%;width:35%;background:linear-gradient(90deg,#8dcfff,#e0c58d);box-shadow:0 0 14px #8dcfff99;animation:loader-progress 1.7s ease-in-out infinite}
-.loader-caption{margin-top:11px;color:#90a2b7;font-size:10px;letter-spacing:.12em}
-@keyframes loader-progress{0%{transform:translateX(-110%)}100%{transform:translateX(390%)}}
-@keyframes loader-arrive{from{opacity:0;transform:translateY(18px) scale(.96)}to{opacity:1;transform:translateY(0) scale(1)}}
-@keyframes loader-pan{from{transform:scale(1.035) translateX(-.4%)}to{transform:scale(1.11) translateX(.4%)}}
-@media(prefers-reduced-motion:reduce){#route-loader:before,.loader-art,.loader-progress{animation:none!important}}
+#route-loader:before{content:"";position:absolute;inset:-2%;background:linear-gradient(90deg,rgba(3,9,17,.94),rgba(4,13,23,.66) 52%,rgba(3,9,17,.91)),url("hero-transport.png") center 57%/cover no-repeat;transform:scale(1.04);animation:loader-pan 16s ease-in-out infinite alternate}
+#route-loader:after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 46%,rgba(20,54,79,.12),rgba(1,6,12,.72) 78%),linear-gradient(0deg,rgba(2,7,13,.4),transparent 40%,rgba(2,7,13,.2))}
+.loader-content{position:relative;z-index:2;width:min(680px,88vw);display:flex;flex-direction:column;align-items:center;text-align:center;padding:34px 0;animation:loader-arrive 1s cubic-bezier(.2,.8,.2,1) both}
+.loader-monogram{width:72px;height:72px;border:1px solid rgba(220,193,139,.75);border-radius:50%;display:grid;place-items:center;color:#e3c991;font-family:Georgia,serif;font-size:27px;letter-spacing:-.08em;box-shadow:0 0 0 7px rgba(220,193,139,.06),0 12px 50px #0008;position:relative}
+.loader-monogram:before{content:"";position:absolute;inset:7px;border:1px solid rgba(220,193,139,.22);border-radius:50%}
+.loader-name{margin:25px 0 0;font-weight:800;font-size:clamp(19px,3vw,29px);letter-spacing:.2em;color:#f5f7fa;text-shadow:0 3px 24px #000}
+.loader-sub{font-size:9px;letter-spacing:.34em;color:#d9c18b;margin-top:9px;text-transform:uppercase}
+.loader-route{width:min(390px,78vw);display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:46px;color:#e4eaf0;font-size:10px;letter-spacing:.16em}
+.loader-country{display:flex;align-items:center;gap:8px;white-space:nowrap}
+.loader-country b{font-size:16px;font-weight:500}
+.loader-rail{height:1px;flex:1;min-width:45px;background:linear-gradient(90deg,rgba(220,193,139,.25),rgba(220,193,139,.8),rgba(130,197,235,.25));position:relative}
+.loader-rail:after{content:"";position:absolute;top:50%;left:0;width:7px;height:7px;border-radius:50%;background:#e5c98e;box-shadow:0 0 14px #e5c98e;transform:translate(-50%,-50%);animation:route-dot 2s ease-in-out infinite}
+.loader-track{width:min(190px,52vw);height:2px;background:#ffffff20;margin-top:34px;overflow:hidden;border-radius:4px}
+.loader-progress{height:100%;width:32%;background:linear-gradient(90deg,#8dcfff,#e0c58d);box-shadow:0 0 14px #8dcfff99;animation:loader-progress 1.8s ease-in-out infinite}
+.loader-caption{margin-top:13px;color:#aab8c9;font-size:9px;letter-spacing:.22em;text-transform:uppercase}
+@keyframes loader-progress{0%{transform:translateX(-115%)}100%{transform:translateX(430%)}}
+@keyframes route-dot{0%{left:0;opacity:.5}50%{left:100%;opacity:1}100%{left:0;opacity:.5}}
+@keyframes loader-arrive{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+@keyframes loader-pan{from{transform:scale(1.04) translateX(-.35%)}to{transform:scale(1.1) translateX(.35%)}}
+@media(max-width:560px){.loader-route{margin-top:38px;gap:10px;font-size:9px}.loader-country{gap:5px}.loader-country b{font-size:14px}.loader-monogram{width:64px;height:64px}}
+@media(prefers-reduced-motion:reduce){#route-loader:before,.loader-progress,.loader-rail:after,.loader-content{animation:none!important}}
 
 </style>
 </head>
 <body>
 <div id="route-loader" aria-label="Завантаження сайту" role="status">
   <div class="loader-content">
-    <img class="loader-art" src="loading-emblem.png" alt="Ivan Pomazanskiy — Україна та Англія">
+    <div class="loader-monogram" aria-hidden="true">IP</div>
     <div class="loader-name">IVAN POMAZANSKIY</div>
-    <div class="loader-sub">Пасажирські перевезення</div>
-    <div class="loader-route">УКРАЇНА <span>↔</span> АНГЛІЯ</div>
+    <div class="loader-sub">Passenger transport · Ukraine — England</div>
+    <div class="loader-route">
+      <span class="loader-country"><b>🇺🇦</b> УКРАЇНА</span>
+      <span class="loader-rail" aria-hidden="true"></span>
+      <span class="loader-country">АНГЛІЯ <b>🇬🇧</b></span>
+    </div>
     <div class="loader-track"><div class="loader-progress"></div></div>
     <div class="loader-caption">ГОТУЄМО ВАШУ ПОДОРОЖ</div>
   </div>
