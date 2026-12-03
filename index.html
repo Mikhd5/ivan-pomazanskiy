@@ -33,9 +33,10 @@ footer{padding:30px 0;color:#8fa0b4;font-size:12px}.footer-row{display:flex;just
 @media(max-width:560px){.brand-mark{width:122px;height:40px}}
 #route-loader{position:fixed;inset:0;z-index:1000;display:grid;place-items:center;overflow:hidden;background:#050d18;opacity:1;visibility:visible;transition:opacity .85s ease,visibility .85s ease}
 #route-loader.is-hidden{opacity:0;visibility:hidden;pointer-events:none}
-#route-loader:after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 42%,rgba(16,35,54,.35),rgba(2,8,15,.55) 78%)}
+#route-loader:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(3,10,19,.9),rgba(4,13,24,.57),rgba(3,10,19,.9)),url("hero-transport.png") center 58%/cover no-repeat;transform:scale(1.035);animation:loader-pan 14s ease-in-out infinite alternate}
+#route-loader:after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 42%,transparent 0%,rgba(2,8,15,.18) 45%,rgba(2,8,15,.8) 100%)}
 .loader-content{position:relative;z-index:2;width:min(760px,88vw);display:flex;flex-direction:column;align-items:center;text-align:center;padding:30px 0}
-.loader-art{width:min(410px,72vw);max-height:240px;object-fit:contain;filter:drop-shadow(0 22px 48px rgba(0,0,0,.52));animation:loader-arrive 1.15s cubic-bezier(.2,.8,.2,1) both}
+.loader-art{width:min(410px,72vw);max-height:240px;object-fit:contain;mix-blend-mode:multiply;filter:brightness(1.35) contrast(1.08) drop-shadow(0 22px 48px rgba(0,0,0,.52));animation:loader-arrive 1.15s cubic-bezier(.2,.8,.2,1) both}
 .loader-name{margin:21px 0 0;font-weight:800;font-size:clamp(20px,3vw,30px);letter-spacing:.18em;color:#f5f7fa;text-shadow:0 3px 24px #000}
 .loader-sub{font-size:10px;letter-spacing:.34em;color:#d9c18b;margin-top:8px;text-transform:uppercase}
 .loader-route{display:flex;align-items:center;gap:15px;margin-top:35px;color:#d8e2ee;font-size:11px;letter-spacing:.18em}
@@ -46,6 +47,7 @@ footer{padding:30px 0;color:#8fa0b4;font-size:12px}.footer-row{display:flex;just
 .loader-caption{margin-top:11px;color:#90a2b7;font-size:10px;letter-spacing:.12em}
 @keyframes loader-progress{0%{transform:translateX(-110%)}100%{transform:translateX(390%)}}
 @keyframes loader-arrive{from{opacity:0;transform:translateY(18px) scale(.96)}to{opacity:1;transform:translateY(0) scale(1)}}
+@keyframes loader-pan{from{transform:scale(1.035) translateX(-.4%)}to{transform:scale(1.11) translateX(.4%)}}
 @media(prefers-reduced-motion:reduce){.loader-art,.loader-progress{animation:none!important}}
 </style>
 </head>
