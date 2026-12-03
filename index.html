@@ -25,11 +25,46 @@ footer{padding:30px 0;color:#8fa0b4;font-size:12px}.footer-row{display:flex;just
 @media(max-width:900px){.navlinks{display:none;position:absolute;top:78px;left:20px;right:20px;padding:20px;border-radius:20px;background:#0b1a2b;border:1px solid var(--line);flex-direction:column}.navlinks.open{display:flex}.menu{display:block}.nav-cta{display:none}.services{grid-template-columns:repeat(2,1fr)}.split,.contact-grid{grid-template-columns:1fr;gap:30px}.photo{min-height:360px}.gallery{grid-template-columns:1fr 1fr;grid-template-rows:190px 190px}.gallery img:first-child{grid-row:auto;grid-column:span 2}.hero{min-height:700px;background-position:60% center}.hero:before{content:"";position:absolute;inset:0;background:#06101a55}}
 @media(max-width:560px){.wrap{width:min(100% - 28px,1160px)}.nav{height:68px}.brand-mark{width:38px;height:38px}.navlinks{top:68px}.hero{min-height:680px;padding:125px 0 70px;background-position:58% center}.hero-content{max-width:100%}h1{font-size:43px}.lead{font-size:15px}.hero-actions{display:grid}.hero-actions .btn{width:100%}section{padding:72px 0}.services{grid-template-columns:1fr 1fr;gap:10px}.service{padding:18px;min-height:210px;border-radius:22px}.service h3{font-size:15px}.service p{font-size:12px}.icon{width:44px;height:44px;border-radius:15px;margin-bottom:17px}.route-card{padding:24px 14px;gap:8px}.route-line{width:48px}.country{font-size:20px}.country small{font-size:10px}.steps{grid-template-columns:1fr}.gallery{grid-template-rows:150px 150px;gap:9px}.photo{min-height:290px}.form{padding:20px}.contact-grid{gap:25px}.section-head{margin-bottom:28px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}*{transition:none!important}}
+
+/* Premium logo and route-loading experience */
+.brand{gap:10px;letter-spacing:0}
+.brand-mark{width:142px;height:46px;display:block;object-fit:contain;background:none;border-radius:0;color:transparent}
+.nav{height:82px}
+@media(max-width:560px){.brand-mark{width:122px;height:40px}}
+#route-loader{position:fixed;inset:0;z-index:1000;display:grid;place-items:center;overflow:hidden;background:#050d18;opacity:1;visibility:visible;transition:opacity .85s ease,visibility .85s ease}
+#route-loader.is-hidden{opacity:0;visibility:hidden;pointer-events:none}
+#route-loader:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(3,10,19,.9),rgba(4,13,24,.57),rgba(3,10,19,.9)),url("hero-transport.png") center 58%/cover no-repeat;transform:scale(1.035);animation:loader-pan 14s ease-in-out infinite alternate}
+#route-loader:after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 42%,transparent 0%,rgba(2,8,15,.18) 45%,rgba(2,8,15,.8) 100%)}
+.loader-content{position:relative;z-index:2;width:min(760px,88vw);display:flex;flex-direction:column;align-items:center;text-align:center;padding:30px 0}
+.loader-art{width:min(410px,72vw);max-height:240px;object-fit:contain;filter:drop-shadow(0 22px 48px rgba(0,0,0,.52));animation:loader-arrive 1.15s cubic-bezier(.2,.8,.2,1) both}
+.loader-name{margin:21px 0 0;font-weight:800;font-size:clamp(20px,3vw,30px);letter-spacing:.18em;color:#f5f7fa;text-shadow:0 3px 24px #000}
+.loader-sub{font-size:10px;letter-spacing:.34em;color:#d9c18b;margin-top:8px;text-transform:uppercase}
+.loader-route{display:flex;align-items:center;gap:15px;margin-top:35px;color:#d8e2ee;font-size:11px;letter-spacing:.18em}
+.loader-route:before,.loader-route:after{content:"";width:48px;height:1px;background:linear-gradient(90deg,transparent,#d8bb7c)}
+.loader-route:after{transform:rotate(180deg)}
+.loader-track{width:min(220px,55vw);height:2px;background:#ffffff25;margin-top:25px;overflow:hidden;border-radius:4px}
+.loader-progress{height:100%;width:35%;background:linear-gradient(90deg,#8dcfff,#e0c58d);box-shadow:0 0 14px #8dcfff99;animation:loader-progress 1.7s ease-in-out infinite}
+.loader-caption{margin-top:11px;color:#90a2b7;font-size:10px;letter-spacing:.12em}
+@keyframes loader-progress{0%{transform:translateX(-110%)}100%{transform:translateX(390%)}}
+@keyframes loader-arrive{from{opacity:0;transform:translateY(18px) scale(.96)}to{opacity:1;transform:translateY(0) scale(1)}}
+@keyframes loader-pan{from{transform:scale(1.035) translateX(-.4%)}to{transform:scale(1.11) translateX(.4%)}}
+@media(prefers-reduced-motion:reduce){#route-loader:before,.loader-art,.loader-progress{animation:none!important}}
+
 </style>
 </head>
 <body>
+<div id="route-loader" aria-label="Завантаження сайту" role="status">
+  <div class="loader-content">
+    <img class="loader-art" src="loading-emblem.png" alt="Ivan Pomazanskiy — Україна та Англія">
+    <div class="loader-name">IVAN POMAZANSKIY</div>
+    <div class="loader-sub">Пасажирські перевезення</div>
+    <div class="loader-route">УКРАЇНА <span>↔</span> АНГЛІЯ</div>
+    <div class="loader-track"><div class="loader-progress"></div></div>
+    <div class="loader-caption">ГОТУЄМО ВАШУ ПОДОРОЖ</div>
+  </div>
+</div>
 <header><div class="wrap nav">
-<a class="brand" href="#top"><span class="brand-mark">IP</span><span>IVAN POMAZANSKIY<small>UKRAINE ↔ ENGLAND</small></span></a>
+<a class="brand" href="#top" aria-label="IVAN POMAZANSKIY"><img class="brand-mark" src="logo-wordmark.png" alt="IVAN POMAZANSKIY — пасажирські перевезення"></a>
 <nav class="navlinks" id="navlinks"><a href="#services">Послуги</a><a href="#about">Про перевезення</a><a href="#route">Маршрут</a><a href="#contacts">Контакти</a></nav>
 <a class="nav-cta" href="#booking">Залишити заявку ↗</a><button class="menu" id="menu" aria-label="Відкрити меню">☰</button>
 </div></header>
@@ -80,6 +115,10 @@ footer{padding:30px 0;color:#8fa0b4;font-size:12px}.footer-row{display:flex;just
 </main>
 <footer><div class="wrap footer-row"><div>© <span id="year"></span> IVAN POMAZANSKIY · Україна ↔ Англія</div><div>Пасажирські та вантажні перевезення</div></div></footer>
 <script>
+const loader=document.getElementById('route-loader');
+const hideLoader=()=>{if(loader)loader.classList.add('is-hidden')};
+window.addEventListener('load',()=>setTimeout(hideLoader,450),{once:true});
+setTimeout(hideLoader,4200);
 const menu=document.getElementById('menu'),nav=document.getElementById('navlinks');
 menu.addEventListener('click',()=>nav.classList.toggle('open'));
 nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
