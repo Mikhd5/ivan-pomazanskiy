@@ -1,0 +1,19 @@
+# Local Vercel project metadata
+.vercel
+
+# Environment files — never commit credentials
+.env
+.env.*
+!.env.example
+
+# Dependencies and build artifacts
+node_modules
+.next
+out
+dist
+build
+
+# Local editor and OS files
+.DS_Store
+Thumbs.db
+*.log
