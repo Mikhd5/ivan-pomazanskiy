@@ -1,0 +1,5 @@
+Contact: mailto:posulka-london@mail.ua
+Expires: 2027-12-03T00:00:00.000Z
+Preferred-Languages: uk, en
+Canonical: https://ivan-pomazanskiy.vercel.app/.well-known/security.txt
+Policy: https://github.com/Mikhd5/ivan-pomazanskiy/blob/main/SECURITY.md
