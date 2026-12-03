@@ -43,6 +43,10 @@
         {
           "key": "X-XSS-Protection",
           "value": "0"
+        },
+        {
+          "key": "Access-Control-Allow-Origin",
+          "value": "https://ivan-pomazanskiy.vercel.app"
         }
       ]
     }
