@@ -11,7 +11,7 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')closeMenu()});
 document.addEventListener('click',e=>{if(nav.classList.contains('open')&&!nav.contains(e.target)&&!menu.contains(e.target))closeMenu()});
 const header=document.querySelector('header');
 const progressFill=document.getElementById('scroll-progress-fill');
-const updateScrollUI=()=>{const max=document.documentElement.scrollHeight-window.innerHeight;const p=max>0?window.scrollY/max:0;if(progressFill)progressFill.style.transform='scaleX('+p+')';header.classList.toggle('is-scrolled',window.scrollY>24)};
+const updateScrollUI=()=>{const max=document.documentElement.scrollHeight-window.innerHeight;const p=max>0?window.scrollY/max:0;if(progressFill)progressFill.dataset.progress=String(Math.round(p*20)*5);header.classList.toggle('is-scrolled',window.scrollY>24)};
 updateScrollUI();window.addEventListener('scroll',updateScrollUI,{passive:true});
 document.getElementById('year').textContent=new Date().getFullYear();
 const reduceMotion=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -26,7 +26,7 @@ const setupSwipeRail=(selector,noteSelector)=>{
  if(!rail||!note)return;
  const fill=note.querySelector('.swipe-meter i'),count=note.querySelector('b');
  const cards=[...rail.children].filter(el=>el.matches('.service,.gallery-card'));
- const update=()=>{const max=rail.scrollWidth-rail.clientWidth;const p=max>0?rail.scrollLeft/max:0;if(fill)fill.style.transform='scaleX('+Math.max(.12,p)+')';if(count){const index=Math.min(cards.length,Math.max(1,Math.round(p*(cards.length-1))+1));count.textContent=String(index).padStart(2,'0')+' / '+String(cards.length).padStart(2,'0')}};
+ const update=()=>{const max=rail.scrollWidth-rail.clientWidth;const p=max>0?rail.scrollLeft/max:0;if(fill)fill.dataset.progress=String(Math.round(p*20)*5);if(count){const index=Math.min(cards.length,Math.max(1,Math.round(p*(cards.length-1))+1));count.textContent=String(index).padStart(2,'0')+' / '+String(cards.length).padStart(2,'0')}};
  rail.addEventListener('scroll',update,{passive:true});window.addEventListener('resize',update,{passive:true});update();
 };
 setupSwipeRail('.services','.services-swipe-note');
