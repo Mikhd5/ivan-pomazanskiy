@@ -515,6 +515,16 @@ header.is-scrolled{background:rgba(5,14,25,.9);border-bottom-color:rgba(180,210,
  .swipe-meter i{transition:none!important}
  .mobile-dock{transition:none!important}
 }
+
+/* Privacy notice visibility */
+.privacy-inline{margin:0;color:#8296aa;font-size:10px;line-height:1.55;text-align:center}
+.privacy-inline a{color:#9edbff;text-decoration:underline;text-decoration-color:rgba(158,219,255,.35);text-underline-offset:3px}
+.privacy-inline a:hover{color:var(--gold)}
+.footer-policy{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.footer-policy a{color:#bdcddd;text-decoration:underline;text-decoration-color:rgba(189,205,221,.35);text-underline-offset:4px}
+.footer-policy a:hover{color:var(--gold)}
+@media(max-width:600px){.privacy-inline{font-size:9px}.footer-policy{gap:9px;flex-direction:column;align-items:flex-start}}
+
 </style>
 </head>
 <body>
@@ -792,10 +802,11 @@ header.is-scrolled{background:rgba(5,14,25,.9);border-bottom-color:rgba(180,210,
 <div class="field"><label for="direction">Напрямок / міста</label><input id="direction" name="direction" placeholder="Наприклад, Україна — Англія"></div>
 <div class="field"><label for="details">Деталі запиту</label><textarea id="details" name="details" placeholder="Бажана дата, кількість пасажирів або опис вантажу..."></textarea></div>
 <button class="btn" type="submit">Надіслати заявку у WhatsApp <svg class="ui-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M8 5h11v11"/></svg></button>
-<div class="hint">Відкриється WhatsApp із підготовленим повідомленням для перевізника.</div>
+<div class="hint">Відкриється WhatsApp із підготовленим повідомленням. Ви самостійно перевірите його та надішлете.</div>
+<p class="privacy-inline">Дані з форми передаються WhatsApp для створення повідомлення. <a href="privacy.html">Політика конфіденційності</a></p>
 </form></div></section>
 </main>
-<footer><div class="wrap footer-row"><div>© <span id="year"></span> IVAN POMAZANSKIY · Україна ↔ Англія</div><div>Пасажирські та вантажні перевезення</div></div></footer>
+<footer><div class="wrap footer-row"><div>© <span id="year"></span> IVAN POMAZANSKIY · Україна ↔ Англія</div><div class="footer-policy"><span>Пасажирські та вантажні перевезення</span><a href="privacy.html">Політика конфіденційності</a></div></div></footer>
 <div class="mobile-dock" id="mobile-dock" aria-label="Швидкі дії">
 <a class="mobile-dock-primary" href="#booking"><span class="dock-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 6.5A2.5 2.5 0 0 1 6.5 4h11A2.5 2.5 0 0 1 20 6.5v11a2.5 2.5 0 0 1-2.5 2.5h-11A2.5 2.5 0 0 1 4 17.5z"/><path d="M8 9h8M8 13h5"/></svg></span><span><b>Залишити заявку</b><small>Відповімо та узгодимо деталі</small></span><svg class="dock-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
 <a class="mobile-dock-secondary" href="#contacts" aria-label="Контакти"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h3l2 5-2 1.5a15 15 0 0 0 5.5 5.5L15 14l5 2v3a1 1 0 0 1-1 1A16 16 0 0 1 4 5a1 1 0 0 1 1-1Z"/></svg><span>Зв’язок</span></a>
