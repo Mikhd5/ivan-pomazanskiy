@@ -511,3 +511,26 @@ header.is-scrolled{background:rgba(5,14,25,.9);border-bottom-color:rgba(180,210,
 .footer-policy a{color:#bdcddd;text-decoration:underline;text-decoration-color:rgba(189,205,221,.35);text-underline-offset:4px}
 .footer-policy a:hover{color:var(--gold)}
 @media(max-width:600px){.privacy-inline{font-size:9px}.footer-policy{gap:9px;flex-direction:column;align-items:flex-start}}
+
+/* Discrete progress steps use classes/data attributes instead of inline styles (CSP-safe). */
+#scroll-progress-fill[data-progress="0"],.swipe-meter i[data-progress="0"]{transform:scaleX(0.00)}
+#scroll-progress-fill[data-progress="5"],.swipe-meter i[data-progress="5"]{transform:scaleX(0.05)}
+#scroll-progress-fill[data-progress="10"],.swipe-meter i[data-progress="10"]{transform:scaleX(0.10)}
+#scroll-progress-fill[data-progress="15"],.swipe-meter i[data-progress="15"]{transform:scaleX(0.15)}
+#scroll-progress-fill[data-progress="20"],.swipe-meter i[data-progress="20"]{transform:scaleX(0.20)}
+#scroll-progress-fill[data-progress="25"],.swipe-meter i[data-progress="25"]{transform:scaleX(0.25)}
+#scroll-progress-fill[data-progress="30"],.swipe-meter i[data-progress="30"]{transform:scaleX(0.30)}
+#scroll-progress-fill[data-progress="35"],.swipe-meter i[data-progress="35"]{transform:scaleX(0.35)}
+#scroll-progress-fill[data-progress="40"],.swipe-meter i[data-progress="40"]{transform:scaleX(0.40)}
+#scroll-progress-fill[data-progress="45"],.swipe-meter i[data-progress="45"]{transform:scaleX(0.45)}
+#scroll-progress-fill[data-progress="50"],.swipe-meter i[data-progress="50"]{transform:scaleX(0.50)}
+#scroll-progress-fill[data-progress="55"],.swipe-meter i[data-progress="55"]{transform:scaleX(0.55)}
+#scroll-progress-fill[data-progress="60"],.swipe-meter i[data-progress="60"]{transform:scaleX(0.60)}
+#scroll-progress-fill[data-progress="65"],.swipe-meter i[data-progress="65"]{transform:scaleX(0.65)}
+#scroll-progress-fill[data-progress="70"],.swipe-meter i[data-progress="70"]{transform:scaleX(0.70)}
+#scroll-progress-fill[data-progress="75"],.swipe-meter i[data-progress="75"]{transform:scaleX(0.75)}
+#scroll-progress-fill[data-progress="80"],.swipe-meter i[data-progress="80"]{transform:scaleX(0.80)}
+#scroll-progress-fill[data-progress="85"],.swipe-meter i[data-progress="85"]{transform:scaleX(0.85)}
+#scroll-progress-fill[data-progress="90"],.swipe-meter i[data-progress="90"]{transform:scaleX(0.90)}
+#scroll-progress-fill[data-progress="95"],.swipe-meter i[data-progress="95"]{transform:scaleX(0.95)}
+#scroll-progress-fill[data-progress="100"],.swipe-meter i[data-progress="100"]{transform:scaleX(1.00)}
