@@ -66,6 +66,100 @@ footer{padding:30px 0;color:#8fa0b4;font-size:12px}.footer-row{display:flex;just
 .country-flag{display:inline-flex;width:27px;height:18px;vertical-align:1px;margin-right:7px;box-shadow:0 0 0 1px #ffffff30;border-radius:2px;overflow:hidden}
 .country-flag svg{width:100%;height:100%;display:block}
 .pill{display:inline-flex;align-items:center}
+
+/* Premium route section */
+.route-section{position:relative;overflow:hidden;padding:112px 0 118px;background:radial-gradient(ellipse at 50% 42%,rgba(24,66,100,.46),transparent 58%),linear-gradient(180deg,#07111f 0%,#091827 52%,#07111f 100%);border-block:1px solid rgba(139,216,255,.12)}
+.route-section:before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.22;background-image:linear-gradient(rgba(139,216,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(139,216,255,.035) 1px,transparent 1px);background-size:54px 54px;mask-image:linear-gradient(180deg,transparent,#000 20%,#000 80%,transparent)}
+.route-section>.wrap{position:relative;z-index:1}
+.route-heading{max-width:820px;margin:0 auto 42px;text-align:center}
+.route-heading .kicker{display:flex;align-items:center;justify-content:center;gap:14px}
+.route-heading-code{font-size:9px;letter-spacing:.16em;color:#8195aa;border-left:1px solid var(--line);padding-left:14px}
+.route-heading h2{font-size:clamp(34px,4.7vw,56px);line-height:1.08;letter-spacing:-.05em;margin:17px 0 13px}
+.route-heading-accent{color:#8bd8ff}
+.route-heading p{color:var(--muted);font-size:15px;margin:0}
+.route-panel{position:relative;overflow:hidden;border:1px solid rgba(139,216,255,.2);border-radius:34px;background:linear-gradient(145deg,rgba(15,35,54,.96),rgba(7,19,32,.98) 66%);box-shadow:0 28px 90px rgba(0,0,0,.24),inset 0 1px 0 rgba(255,255,255,.035);padding:26px 34px 24px}
+.route-panel:before{content:"";position:absolute;width:480px;height:300px;top:-210px;left:50%;transform:translateX(-50%);background:radial-gradient(ellipse,rgba(82,177,242,.12),transparent 70%);pointer-events:none}
+.route-panel-top,.route-panel-bottom{position:relative;z-index:2;display:flex;justify-content:space-between;align-items:center;gap:18px}
+.route-status{display:flex;align-items:center;gap:9px;color:#c5d5e5;font-size:10px;font-weight:800;letter-spacing:.18em}
+.route-status-dot{width:7px;height:7px;border-radius:50%;background:#79d8ad;box-shadow:0 0 0 5px rgba(121,216,173,.1),0 0 15px rgba(121,216,173,.5)}
+.route-panel-code{font-size:9px;letter-spacing:.17em;color:#8195aa}
+.route-panel-code span{color:var(--gold);padding:0 5px}
+.route-map-wrap{position:relative;margin:10px auto 0;max-width:1000px}
+.route-map{display:block;width:100%;height:auto;overflow:visible}
+.route-land{fill:url(#route-land-gradient);stroke:rgba(131,190,224,.4);stroke-width:1.5;stroke-linejoin:round}
+.route-borders{fill:none;stroke:rgba(153,196,224,.22);stroke-width:1.1;stroke-linecap:round;stroke-linejoin:round}
+.route-path-base{fill:none;stroke:rgba(151,192,220,.28);stroke-width:3;stroke-linecap:round;stroke-dasharray:3 10}
+.route-path-flow{fill:none;stroke:url(#route-line-gradient);stroke-width:3.2;stroke-linecap:round;stroke-dasharray:5 13;filter:drop-shadow(0 0 7px rgba(93,187,255,.65));animation:route-dash-flow 22s linear infinite}
+.route-endpoint-halo{fill:rgba(87,184,255,.12);stroke:rgba(139,216,255,.3);stroke-width:1}
+.route-endpoint-ring{fill:#0c2438;stroke:#9cdaff;stroke-width:2}
+.route-endpoint-core{fill:#e2c88f}
+.route-endpoint--ua .route-endpoint-ring{stroke:#d9bd82}
+.route-vehicle{fill:#e4c990;stroke:#07111f;stroke-width:1.3;filter:drop-shadow(0 2px 6px rgba(0,0,0,.6))}
+.route-vehicle circle{fill:#8bd8ff;stroke:#07111f;stroke-width:1}
+.route-map-caption{display:flex;justify-content:space-between;gap:12px;padding:0 4.5%;margin-top:-4px;color:#71879d;font-size:8px;letter-spacing:.2em}
+.route-stops{position:relative;z-index:2;display:grid;grid-template-columns:1fr 1.15fr 1fr;align-items:center;gap:28px;margin:14px 0 24px;padding:20px 24px;border:1px solid rgba(139,216,255,.14);border-radius:22px;background:linear-gradient(90deg,rgba(25,57,82,.48),rgba(9,24,39,.32),rgba(25,57,82,.48))}
+.route-stop{display:flex;align-items:center;gap:14px;min-width:0}
+.route-stop--end{justify-content:flex-end;text-align:right}
+.route-stop .country-flag{width:34px;height:23px;margin:0;flex:0 0 auto;border-radius:3px;box-shadow:0 0 0 1px rgba(255,255,255,.2),0 5px 15px rgba(0,0,0,.2)}
+.route-stop-label{display:block;margin-bottom:3px;color:#87a0b7;font-size:9px;font-weight:800;letter-spacing:.18em}
+.route-stop strong{display:block;color:#f4f7fb;font-size:clamp(18px,2.1vw,25px);line-height:1.1;letter-spacing:-.03em}
+.route-between{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:10px;text-align:center}
+.route-between-line{height:1px;background:linear-gradient(90deg,transparent,rgba(139,216,255,.65))}
+.route-between-arrow{color:var(--gold);font-size:24px;line-height:1}
+.route-between-caption{grid-column:1/-1;color:#7890a7;font-size:8px;letter-spacing:.18em}
+.route-panel-bottom{padding:0 2px}
+.route-services{display:flex;align-items:center;flex-wrap:wrap;gap:20px}
+.route-services>span{display:inline-flex;align-items:center;gap:8px;color:#b9c9d8;font-size:11px}
+.route-service-icon{width:18px;height:18px;display:inline-block;position:relative;color:#8bd8ff}
+.route-service-icon:before,.route-service-icon:after{content:"";position:absolute;border:1.4px solid currentColor}
+.route-service-icon--person:before{width:5px;height:5px;border-radius:50%;left:6px;top:1px}
+.route-service-icon--person:after{width:11px;height:7px;border-radius:7px 7px 3px 3px;left:3px;bottom:1px}
+.route-service-icon--parcel:before{width:12px;height:11px;left:2px;top:3px;transform:skewY(-7deg)}
+.route-service-icon--parcel:after{height:11px;left:8px;top:3px;border-width:0 0 0 1px}
+.route-service-icon--cargo:before{width:13px;height:8px;left:1px;top:5px;border-radius:2px}
+.route-service-icon--cargo:after{width:3px;height:3px;left:3px;bottom:0;border-radius:50%;box-shadow:9px 0 0 -0.5px #0b1c2b,9px 0 0 0 currentColor}
+.route-cta{display:inline-flex;align-items:center;gap:10px;padding:12px 18px;border:1px solid rgba(215,189,131,.42);border-radius:999px;background:linear-gradient(110deg,rgba(215,189,131,.16),rgba(139,216,255,.07));color:#f3dfb2;font-size:11px;font-weight:800;transition:transform .25s ease,border-color .25s ease,background .25s ease}
+.route-cta:hover{transform:translateY(-2px);border-color:rgba(215,189,131,.8);background:rgba(215,189,131,.2)}
+.route-cta svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+@keyframes route-dash-flow{to{stroke-dashoffset:-360}}
+@media(max-width:760px){
+ .route-section{padding:82px 0}
+ .route-heading{margin-bottom:28px}
+ .route-heading .kicker{flex-wrap:wrap;gap:8px}
+ .route-panel{padding:20px 16px 18px;border-radius:26px}
+ .route-panel-code{font-size:8px}
+ .route-map-wrap{margin-top:16px}
+ .route-map{min-height:180px}
+ .route-map-caption{font-size:7px}
+ .route-stops{grid-template-columns:1fr 1fr;gap:14px;padding:16px;margin:12px 0 18px}
+ .route-between{grid-column:1/-1;grid-row:2;max-width:260px;width:100%;justify-self:center}
+ .route-stop--end{justify-content:flex-end}
+ .route-panel-bottom{align-items:flex-start;flex-direction:column}
+ .route-services{gap:14px}
+}
+@media(max-width:460px){
+ .route-heading h2{font-size:34px}
+ .route-heading-accent{display:block;margin-top:5px;font-size:.72em;line-height:1.25}
+ .route-heading p{font-size:13px}
+ .route-panel-top{align-items:flex-start;flex-direction:column;gap:8px}
+ .route-map{min-height:145px}
+ .route-map-caption{letter-spacing:.12em}
+ .route-stops{padding:13px 10px;gap:11px}
+ .route-stop{gap:8px}
+ .route-stop .country-flag{width:27px;height:19px}
+ .route-stop-label{font-size:8px;letter-spacing:.12em}
+ .route-stop strong{font-size:18px}
+ .route-between-caption{font-size:7px}
+ .route-services{gap:11px}
+ .route-services>span{font-size:10px;gap:6px}
+ .route-cta{width:100%;justify-content:center}
+}
+@media(prefers-reduced-motion:reduce){
+ .route-path-flow{animation:none;stroke-dasharray:4 10}
+ .route-vehicle{display:none}
+ .route-cta{transition:none}
+}
+
 </style>
 </head>
 <body>
@@ -106,8 +200,123 @@ footer{padding:30px 0;color:#8fa0b4;font-size:12px}.footer-row{display:flex;just
 <div class="feature"><div class="check">✓</div><div><b>Кілька видів перевезень</b><span>Пасажири, посилки, вантажі та передача документів.</span></div></div>
 <div class="feature"><div class="check">✓</div><div><b>Зручний зв'язок</b><span>Можна звернутися телефоном або залишити заявку онлайн.</span></div></div>
 </div></div></div></section>
-<section class="route" id="route"><div class="wrap"><div class="section-head reveal" style="text-align:center;margin-inline:auto"><div class="kicker">Міжнародний напрямок</div><h2>Україна — Англія</h2><p>Зв'яжіться з нами, щоб уточнити міста, доступні дати та умови поїздки.</p></div>
-<div class="route-card reveal"><div class="country"><span class="country-flag flag-ua" aria-hidden="true"><svg viewBox="0 0 24 16"><path fill="#2878d0" d="M0 0h24v8H0z"/><path fill="#f4d34e" d="M0 8h24v8H0z"/></svg></span> Україна<small>Місце відправлення</small></div><div class="route-line" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M5 16h21M19 8l8 8-8 8"/></svg></div><div class="country"><span class="country-flag flag-uk" aria-hidden="true"><svg viewBox="0 0 24 16"><path fill="#012169" d="M0 0h24v16H0z"/><path stroke="#fff" stroke-width="4" d="m0 0 24 16M24 0 0 16"/><path stroke="#c8102e" stroke-width="1.5" d="m0 0 24 16M24 0 0 16"/><path stroke="#fff" stroke-width="5" d="M12 0v16M0 8h24"/><path stroke="#c8102e" stroke-width="2.5" d="M12 0v16M0 8h24"/></svg></span> Англія<small>Місце прибуття</small></div></div></div></section>
+<section class="route route-section" id="route">
+  <div class="wrap">
+    <div class="route-heading reveal">
+      <div class="kicker">МІЖНАРОДНИЙ МАРШРУТ <span class="route-heading-code">UKRAINE / ENGLAND</span></div>
+      <h2>Україна — Англія<span class="route-heading-accent">. Один напрямок — багато можливостей.</span></h2>
+      <p>Плануєте поїздку або передачу? Узгодимо міста, дату та умови перевезення особисто.</p>
+    </div>
+
+    <div class="route-panel reveal">
+      <div class="route-panel-top">
+        <div class="route-status"><span class="route-status-dot"></span> НАПРЯМОК ПЕРЕВЕЗЕНЬ</div>
+        <div class="route-panel-code">МІЖНАРОДНІ ПОЇЗДКИ <span>·</span> UA — UK</div>
+      </div>
+
+      <div class="route-map-wrap">
+        <svg class="route-map" viewBox="0 0 1000 390" role="img" aria-labelledby="route-map-title route-map-desc">
+          <title id="route-map-title">Схематичний маршрут між Україною та Англією</title>
+          <desc id="route-map-desc">Стилізована карта Європи з маршрутом, що з'єднує Україну та Англію.</desc>
+          <defs>
+            <linearGradient id="route-land-gradient" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#21486a" stop-opacity=".58"/>
+              <stop offset="1" stop-color="#10283e" stop-opacity=".28"/>
+            </linearGradient>
+            <linearGradient id="route-line-gradient" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0" stop-color="#d7bd83"/>
+              <stop offset=".52" stop-color="#78caff"/>
+              <stop offset="1" stop-color="#8bd8ff"/>
+            </linearGradient>
+            <radialGradient id="route-glow">
+              <stop offset="0" stop-color="#59baff" stop-opacity=".22"/>
+              <stop offset="1" stop-color="#59baff" stop-opacity="0"/>
+            </radialGradient>
+            <pattern id="route-grid" width="44" height="44" patternUnits="userSpaceOnUse">
+              <path d="M44 0H0V44" fill="none" stroke="#8ecfff" stroke-opacity=".055" stroke-width="1"/>
+            </pattern>
+          </defs>
+
+          <rect width="1000" height="390" fill="url(#route-grid)"/>
+          <ellipse cx="530" cy="190" rx="410" ry="190" fill="url(#route-glow)"/>
+
+          <g class="route-land">
+            <!-- British Isles -->
+            <path d="M235 100 252 83 269 87 275 104 267 119 274 137 264 155 268 174 253 190 242 176 247 158 235 146 241 126 230 113Z"/>
+            <path d="M211 111 222 103 230 115 224 131 212 128Z"/>
+            <!-- Scandinavia -->
+            <path d="M423 31 450 18 469 30 462 54 476 77 465 99 448 113 435 94 440 72 422 53Z"/>
+            <path d="M485 21 504 12 520 23 515 48 529 67 514 91 498 78 500 54 485 42Z"/>
+            <!-- Continental Europe -->
+            <path d="M318 171 340 145 374 139 399 151 427 144 453 160 476 153 499 164 527 155 552 167 580 155 610 163 637 151 666 162 693 154 720 168 751 158 780 171 812 166 838 183 872 178 900 196 915 220 903 240 883 245 865 265 837 268 824 289 795 292 776 315 748 305 731 321 703 309 680 319 655 306 630 316 607 297 580 305 563 284 537 292 518 269 491 276 474 252 450 258 434 237 411 239 398 218 374 227 357 208 334 207Z"/>
+            <!-- Iberian peninsula -->
+            <path d="M382 245 411 233 443 243 454 270 438 296 408 301 385 281 369 263Z"/>
+            <!-- Italy and nearby peninsulas -->
+            <path d="M514 257 532 262 541 283 552 299 544 318 531 301 524 282Z"/>
+            <path d="M573 275 591 279 602 293 594 309 580 300Z"/>
+            <!-- Eastern extension -->
+            <path d="M804 172 842 151 877 157 914 177 941 199 938 226 919 244 889 234 867 214 836 211Z"/>
+          </g>
+
+          <g class="route-borders">
+            <path d="M341 151 354 180 345 204 365 225M397 151 389 179 408 202 398 220M450 160 438 188 457 215 449 250M500 164 494 190 512 218 503 269M553 167 546 196 564 223 552 284M608 163 596 190 615 218 604 296M665 162 651 190 672 220 657 306M720 168 707 194 727 222 703 309M777 171 761 196 779 224 748 305M830 181 814 204 837 232 824 268" />
+            <path d="M374 139 385 162 413 174 427 144M476 153 479 181 499 204 527 155M610 163 626 184 666 162M693 154 700 180 720 168M751 158 756 184 780 171M812 166 824 190 838 183" />
+          </g>
+
+          <path id="route-journey-path" class="route-path-base" d="M840 218 C740 82 604 95 516 154 S344 235 258 157"/>
+          <path class="route-path-flow" d="M840 218 C740 82 604 95 516 154 S344 235 258 157"/>
+
+          <g class="route-endpoint route-endpoint--uk">
+            <circle cx="258" cy="157" r="24" class="route-endpoint-halo"/>
+            <circle cx="258" cy="157" r="9" class="route-endpoint-ring"/>
+            <circle cx="258" cy="157" r="4" class="route-endpoint-core"/>
+          </g>
+          <g class="route-endpoint route-endpoint--ua">
+            <circle cx="840" cy="218" r="24" class="route-endpoint-halo"/>
+            <circle cx="840" cy="218" r="9" class="route-endpoint-ring"/>
+            <circle cx="840" cy="218" r="4" class="route-endpoint-core"/>
+          </g>
+
+          <g class="route-vehicle" aria-hidden="true">
+            <rect x="-16" y="-8" width="30" height="15" rx="3"/>
+            <path d="M-9 -8v-6h11l7 6"/>
+            <circle cx="-8" cy="8" r="3"/>
+            <circle cx="8" cy="8" r="3"/>
+            <animateMotion dur="8s" repeatCount="indefinite" rotate="auto">
+              <mpath href="#route-journey-path"/>
+            </animateMotion>
+          </g>
+        </svg>
+        <div class="route-map-caption"><span>ЄВРОПА</span><span>СХЕМАТИЧНЕ ВІДОБРАЖЕННЯ МАРШРУТУ</span></div>
+      </div>
+
+      <div class="route-stops">
+        <div class="route-stop route-stop--start">
+          <span class="country-flag flag-ua" aria-hidden="true"><svg viewBox="0 0 24 16"><path fill="#2878d0" d="M0 0h24v8H0z"/><path fill="#f4d34e" d="M0 8h24v8H0z"/></svg></span>
+          <div><span class="route-stop-label">ВІДПРАВЛЕННЯ</span><strong>Україна</strong></div>
+        </div>
+        <div class="route-between">
+          <span class="route-between-line"></span>
+          <span class="route-between-arrow">→</span>
+          <span class="route-between-caption">МІЖНАРОДНИЙ МАРШРУТ</span>
+        </div>
+        <div class="route-stop route-stop--end">
+          <span class="country-flag flag-uk" aria-hidden="true"><svg viewBox="0 0 24 16"><path fill="#012169" d="M0 0h24v16H0z"/><path stroke="#fff" stroke-width="4" d="m0 0 24 16M24 0 0 16"/><path stroke="#c8102e" stroke-width="1.5" d="m0 0 24 16M24 0 0 16"/><path stroke="#fff" stroke-width="5" d="M12 0v16M0 8h24"/><path stroke="#c8102e" stroke-width="2.5" d="M12 0v16M0 8h24"/></svg></span>
+          <div><span class="route-stop-label">ПРИБУТТЯ</span><strong>Англія</strong></div>
+        </div>
+      </div>
+
+      <div class="route-panel-bottom">
+        <div class="route-services">
+          <span><i class="route-service-icon route-service-icon--person" aria-hidden="true"></i> Пасажири</span>
+          <span><i class="route-service-icon route-service-icon--parcel" aria-hidden="true"></i> Посилки</span>
+          <span><i class="route-service-icon route-service-icon--cargo" aria-hidden="true"></i> Вантажі</span>
+        </div>
+        <a class="route-cta" href="#booking">Узгодити поїздку <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M8 5h11v11"/></svg></a>
+      </div>
+    </div>
+  </div>
+</section>
 <section><div class="wrap"><div class="section-head reveal"><div class="kicker">Як замовити</div><h2>Три прості кроки</h2><p>Залиште заявку — і ми зв'яжемося з вами для уточнення деталей.</p></div>
 <div class="steps"><article class="step reveal"><div class="step-num">КРОК 01</div><h3>Оберіть послугу</h3><p>Пасажирська поїздка, посилка, вантаж або документи.</p></article><article class="step reveal"><div class="step-num">КРОК 02</div><h3>Надішліть запит</h3><p>Вкажіть контакт і коротко опишіть, що потрібно організувати.</p></article><article class="step reveal"><div class="step-num">КРОК 03</div><h3>Узгодьте деталі</h3><p>Підтвердьте маршрут, дату, умови та вартість безпосередньо з перевізником.</p></article></div></div></section>
 <section><div class="wrap"><div class="section-head reveal"><div class="kicker">Атмосфера подорожі</div><h2>Ваш шлях — наша справа</h2></div>
